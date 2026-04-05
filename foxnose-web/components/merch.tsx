@@ -1,0 +1,34 @@
+import { Card, CardContent } from "@/components/ui/card"
+import { Badge } from "@/components/ui/badge"
+
+const items = [
+  { name: "Foxnose T-Shirt" },
+  { name: "Pint Glass" },
+  { name: "Cap" },
+  { name: "Tote Bag" },
+]
+
+export function Merch() {
+  return (
+    <section id="merch" className="py-24 px-6">
+      <div className="max-w-6xl mx-auto">
+        <h2 className="text-3xl md:text-4xl font-bold tracking-tight uppercase mb-4 text-center">
+          Merchandise
+        </h2>
+        <p className="text-muted-foreground text-center mb-16">
+          Coming soon — visit us at the brewery
+        </p>
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+          {items.map((item) => (
+            <Card key={item.name} className="flex flex-col items-center text-center py-8 px-4 gap-4">
+              <CardContent className="p-0 flex flex-col items-center gap-3">
+                <p className="font-medium text-sm">{item.name}</p>
+                <Badge variant="secondary">Coming Soon</Badge>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}

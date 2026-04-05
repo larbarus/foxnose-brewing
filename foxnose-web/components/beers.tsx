@@ -1,0 +1,67 @@
+import {
+  Card,
+  CardContent,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card"
+import { Badge } from "@/components/ui/badge"
+
+const beers = [
+  {
+    name: "Räven Röd",
+    style: "Amber Ale",
+    notes:
+      "Malty sweetness with notes of caramel and a clean bitter finish. A sessionable ale with depth.",
+    abv: "~5.2% ABV",
+  },
+  {
+    name: "Voxnaes Vit",
+    style: "Wheat Beer",
+    notes:
+      "Hazy, citrus-forward with a light refreshing body. Bright and easy-drinking with subtle spice.",
+    abv: "~4.8% ABV",
+  },
+  {
+    name: "Mörk Dal",
+    style: "Stout",
+    notes:
+      "Roasted coffee and dark chocolate, smooth and full-bodied. Rich without being heavy.",
+    abv: "~6.1% ABV",
+  },
+]
+
+export function Beers() {
+  return (
+    <section id="beers" className="py-24 px-6">
+      <div className="max-w-6xl mx-auto">
+        <h2 className="text-3xl md:text-4xl font-bold tracking-tight uppercase mb-16 text-center">
+          The Beers
+        </h2>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          {beers.map((beer) => (
+            <Card key={beer.name} className="flex flex-col">
+              <CardHeader>
+                <div className="flex items-start justify-between gap-2">
+                  <CardTitle className="text-xl font-bold">
+                    {beer.name}
+                  </CardTitle>
+                  <Badge variant="outline" className="text-primary border-primary shrink-0">
+                    {beer.style}
+                  </Badge>
+                </div>
+              </CardHeader>
+              <CardContent className="flex flex-col gap-4 flex-1">
+                <p className="text-muted-foreground text-sm leading-relaxed">
+                  {beer.notes}
+                </p>
+                <p className="text-primary font-mono text-sm mt-auto">
+                  {beer.abv}
+                </p>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}

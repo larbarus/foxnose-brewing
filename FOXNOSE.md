@@ -4,7 +4,8 @@
 Foxnose Brewing Company is a microbrewery based in Voxnaes, Sweden. Small-scale craft beer production operating under Swedish farm sales regulations (gårdsförsäljning), within the restrictions effective June 1.
 
 ## Location
-- **Voxnaes, Sweden**
+- **Rävsnäs, Gräddö, Norrtälje, Sweden**
+- **Founder:** Maria Baecklund
 
 ## Business Model
 - Craft beer production (small scale, farm sales regulation)

@@ -7,10 +7,10 @@ import { Menu } from "lucide-react"
 import { cn } from "@/lib/utils"
 
 const links = [
-  { label: "Beers", href: "#beers" },
+  { label: "Öl", href: "#beers" },
   { label: "Merch", href: "#merch" },
-  { label: "Compliance", href: "#compliance" },
-  { label: "Testimonials", href: "#testimonials" },
+  { label: "Tillstånd", href: "#compliance" },
+  { label: "Omdömen", href: "#testimonials" },
 ]
 
 export function Nav() {
@@ -20,7 +20,7 @@ export function Nav() {
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur border-b border-border">
       <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
         <span className="text-foreground font-bold tracking-widest uppercase text-sm">
-          Foxnose Brewing Company
+          Foxnås Brewing Company
         </span>
 
         {/* Desktop links */}

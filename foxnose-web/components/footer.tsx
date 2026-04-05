@@ -1,0 +1,18 @@
+import { Separator } from "@/components/ui/separator"
+
+export function Footer() {
+  return (
+    <footer id="footer" className="py-12 px-6">
+      <div className="max-w-6xl mx-auto">
+        <Separator className="mb-8" />
+        <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-muted-foreground">
+          <span>Foxnose Brewing Co. · Voxnaes, Sweden</span>
+          <span>© 2025 Foxnose Brewing. All rights reserved.</span>
+        </div>
+        <p className="text-center text-xs text-muted-foreground mt-4 tracking-widest uppercase">
+          foxnosebrewing.com
+        </p>
+      </div>
+    </footer>
+  )
+}

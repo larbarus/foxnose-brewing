@@ -3,6 +3,7 @@ import { Hero } from "@/components/hero"
 import { Beers } from "@/components/beers"
 import { Merch } from "@/components/merch"
 import { Compliance } from "@/components/compliance"
+import { Testimonials } from "@/components/testimonials"
 
 export default function Home() {
   return (
@@ -12,6 +13,7 @@ export default function Home() {
       <Beers />
       <Merch />
       <Compliance />
+      <Testimonials />
     </main>
   )
 }

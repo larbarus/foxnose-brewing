@@ -17,14 +17,14 @@ export function Hero() {
 
       <div className="relative z-10 text-center px-6 max-w-3xl mx-auto">
         <p className="text-primary text-sm font-medium tracking-widest uppercase mb-6">
-          Voxnaes, Sweden
+          Cream Island, Sweden
         </p>
         <h1 className="text-5xl md:text-7xl font-bold tracking-tight uppercase mb-6 leading-none">
           Craft Beer,
           <br />
           Rooted in
           <br />
-          <span className="text-primary">Voxnaes</span>
+          <span className="text-primary">Cream Island</span>
         </h1>
         <p className="text-muted-foreground text-lg md:text-xl mb-10 max-w-xl mx-auto">
           Small-batch, farm-brewed craft beer made with care in the Swedish

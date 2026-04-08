@@ -19,13 +19,21 @@ export function Hero() {
         <p className="text-sm font-medium tracking-widest uppercase mb-3" style={{ color: '#FFA406' }}>
           Cream Island, Sweden
         </p>
-        <div className="mx-auto mb-3 w-full max-w-xl" style={{ aspectRatio: '600 / 300' }}>
+        <div className="mx-auto mb-3 w-full max-w-xl relative" style={{ aspectRatio: '600 / 300' }}>
+          {/* Vit logo som bas */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/FOXneg.png"
+            alt="Foxnose Brewing"
+            className="absolute inset-0 w-full h-full object-contain"
+          />
+          {/* Video maskad mot logo-formen — räven rör sig genom bokstäverna */}
           <video
             autoPlay
             muted
             loop
             playsInline
-            className="w-full h-full object-contain object-bottom"
+            className="absolute inset-0 w-full h-full object-contain object-bottom mix-blend-multiply"
             style={{
               maskImage: 'url(/FOXneg.png)',
               maskSize: 'contain',

@@ -25,7 +25,7 @@ export function Hero() {
             muted
             loop
             playsInline
-            className="w-full h-full object-cover"
+            className="w-full h-full object-contain object-bottom"
             style={{
               maskImage: 'url(/FOXneg.png)',
               maskSize: 'contain',

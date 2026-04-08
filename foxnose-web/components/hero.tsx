@@ -60,8 +60,8 @@ export function Hero() {
               className="absolute top-0 h-full mix-blend-multiply"
               style={{
                 width: '300%',
-                animation: 'foxSlide 6s linear infinite',
-                filter: 'contrast(1.3)',
+                animation: 'foxSlide 14s linear infinite',
+                filter: 'contrast(1.3) brightness(1.25)',
               }}
             >
               <source src="/FOXvideo.mp4" type="video/mp4" />

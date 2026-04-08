@@ -5,7 +5,7 @@ import { Separator } from "@/components/ui/separator"
 const testimonials = [
   {
     quote:
-      "Räven Röd is unlike anything I've had from a Swedish micro — complex but incredibly drinkable.",
+      "Pale Fox is unlike anything I've had from a Swedish micro — complex but incredibly drinkable.",
     name: "Erik S.",
     location: "Stockholm",
     initials: "ES",
@@ -19,7 +19,7 @@ const testimonials = [
   },
   {
     quote:
-      "Mörk Dal pairs beautifully with smoked meats. A stout that belongs on any craft list.",
+      "Black Fox pairs beautifully with smoked meats. A stout that belongs on any craft list.",
     name: "Jonas M.",
     location: "Uppsala",
     initials: "JM",

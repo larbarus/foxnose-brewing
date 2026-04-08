@@ -22,13 +22,14 @@ export function Hero() {
         <p className="text-sm font-medium tracking-widest uppercase mb-3" style={{ color: '#FFA406' }}>
           Cream Island, Sweden
         </p>
-        <div className="mx-auto mb-3 w-full max-w-xl relative overflow-hidden" style={{ aspectRatio: '600 / 300' }}>
-          {/* Vit logo som bas */}
+        <div className="mx-auto mb-3 w-full max-w-xl relative overflow-hidden" style={{ aspectRatio: '600 / 300', backgroundColor: '#ffffff' }}>
+          {/* Vit logo som bas — samma vita som videons bakgrund */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/FOXneg.png"
             alt="Foxnose Brewing"
             className="absolute inset-0 w-full h-full object-contain"
+            style={{ filter: 'brightness(1)' }}
           />
           {/* Maskad yta — räven glider fysiskt in från höger och ut till vänster */}
           <div
@@ -60,8 +61,8 @@ export function Hero() {
               className="absolute top-0 h-full mix-blend-multiply"
               style={{
                 width: '300%',
-                animation: 'foxSlide 28s linear infinite',
-                filter: 'contrast(1.4) brightness(1.7) saturate(0)',
+                animation: 'foxSlide 60s linear infinite',
+                filter: 'contrast(1.5) saturate(0)',
               }}
             >
               <source src="/FOXvideo.mp4" type="video/mp4" />

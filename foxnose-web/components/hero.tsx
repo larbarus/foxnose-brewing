@@ -1,6 +1,5 @@
 "use client"
 
-import Image from "next/image"
 import { buttonVariants } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
 
@@ -20,14 +19,28 @@ export function Hero() {
         <p className="text-sm font-medium tracking-widest uppercase mb-3" style={{ color: '#FFA406' }}>
           Cream Island, Sweden
         </p>
-        <Image
-          src="/FOXneg.png"
-          alt="Foxnose Brewing"
-          width={600}
-          height={300}
-          className="mx-auto mb-3 w-full max-w-xl"
-          priority
-        />
+        <div className="mx-auto mb-3 w-full max-w-xl" style={{ aspectRatio: '600 / 300' }}>
+          <video
+            autoPlay
+            muted
+            loop
+            playsInline
+            className="w-full h-full object-cover"
+            style={{
+              maskImage: 'url(/FOXneg.png)',
+              maskSize: 'contain',
+              maskRepeat: 'no-repeat',
+              maskPosition: 'center',
+              maskMode: 'luminance',
+              WebkitMaskImage: 'url(/FOXneg.png)',
+              WebkitMaskSize: 'contain',
+              WebkitMaskRepeat: 'no-repeat',
+              WebkitMaskPosition: 'center',
+            } as React.CSSProperties}
+          >
+            <source src="/black-fox-moving-forward.mp4" type="video/mp4" />
+          </video>
+        </div>
         <p className="mt-0 mb-5 max-w-xl mx-auto text-center text-sm leading-relaxed" style={{ color: '#83807A' }}>
           Small-batch, farm-brewed craft beer made with love in Cream Island, Sweden. Available and served at Foxnose Brewery under the Small Farm Sale Act 2025:299
         </p>

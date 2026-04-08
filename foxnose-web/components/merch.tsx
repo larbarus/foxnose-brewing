@@ -2,7 +2,7 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 
 const items = [
-  { name: "Foxnose T-Shirt", image: null },
+  { name: "Foxnose T-Shirt", image: "/FOXtee.png" },
   { name: "Pint Glass", image: null },
   { name: "Cap", image: null },
   { name: "Tote Bag", image: "/FOXtote.png" },

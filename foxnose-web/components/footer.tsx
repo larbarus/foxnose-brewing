@@ -6,7 +6,7 @@ export function Footer() {
       <div className="max-w-6xl mx-auto">
         <Separator className="mb-8" />
         <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-muted-foreground">
-          <span>Foxnose Brewing Co. · Voxnaes, Sweden</span>
+          <span>Foxnose Brewing Co. · Cream Island, Sweden</span>
           <span>© 2025 Foxnose Brewing. All rights reserved.</span>
         </div>
         <p className="text-center text-xs text-muted-foreground mt-4 tracking-widest uppercase">

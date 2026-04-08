@@ -8,7 +8,7 @@ const approvals = [
   },
   {
     label: "Kommunalt tillstånd",
-    detail: "Municipal Permit — Voxnaes municipality",
+    detail: "Municipal Permit — Cream Island municipality",
   },
   {
     label: "Livsmedelsverket-registrering",

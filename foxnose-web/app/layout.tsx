@@ -7,7 +7,7 @@ import { irishGrover } from "@/lib/fonts"
 
 export const metadata: Metadata = {
   title: "Foxnose Brewing",
-  description: "Craft beer, rooted in Voxnaes, Sweden.",
+  description: "Craft beer, rooted in Cream Island, Sweden.",
 }
 
 export default function RootLayout({

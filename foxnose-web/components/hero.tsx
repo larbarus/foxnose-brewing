@@ -21,7 +21,7 @@ export function Hero() {
           Cream Island, Sweden
         </p>
         <Image
-          src="/FOXneg.png"
+          src="/FOXFOXneg.png"
           alt="Foxnose Brewing"
           width={600}
           height={300}

@@ -8,21 +8,24 @@ import { Badge } from "@/components/ui/badge"
 
 const beers = [
   {
-    name: "Räven Röd",
+    name: "Pale Fox",
+    latin: "Vulpes pallida",
     style: "Amber Ale",
     notes:
       "Malty sweetness with notes of caramel and a clean bitter finish. A sessionable ale with depth.",
     abv: "~5.2% ABV",
   },
   {
-    name: "Voxnaes Vit",
+    name: "Arctic Fox",
+    latin: "Vulpes lagopus",
     style: "Wheat Beer",
     notes:
       "Hazy, citrus-forward with a light refreshing body. Bright and easy-drinking with subtle spice.",
     abv: "~4.8% ABV",
   },
   {
-    name: "Mörk Dal",
+    name: "Black Fox",
+    latin: "Vulpes vulpes",
     style: "Stout",
     notes:
       "Roasted coffee and dark chocolate, smooth and full-bodied. Rich without being heavy.",
@@ -44,6 +47,7 @@ export function Beers() {
                 <div className="flex items-start justify-between gap-2">
                   <CardTitle className="text-xl font-bold">
                     {beer.name}
+                    <span className="block text-sm font-light italic text-muted-foreground">{beer.latin}</span>
                   </CardTitle>
                   <Badge variant="outline" className="text-primary border-primary shrink-0">
                     {beer.style}

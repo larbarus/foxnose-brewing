@@ -61,7 +61,7 @@ export function Hero() {
               style={{
                 width: '300%',
                 animation: 'foxSlide 14s linear infinite',
-                filter: 'contrast(1.3) brightness(1.25)',
+                filter: 'contrast(1.3) brightness(1.4) saturate(0.6)',
               }}
             >
               <source src="/FOXvideo.mp4" type="video/mp4" />

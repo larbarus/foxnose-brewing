@@ -24,8 +24,8 @@ export function Compliance() {
   return (
     <section id="compliance" className="py-24 px-6">
       <div className="max-w-3xl mx-auto">
-        <h2 className="text-3xl md:text-4xl font-bold tracking-tight uppercase mb-4 text-center">
-          Licensed &amp; Compliant
+        <h2 className="uppercase mb-4 text-center" style={{ fontFamily: "'Bebas Neue', sans-serif", color: '#FFA406', fontSize: 'clamp(4.5rem, 9vw, 6rem)' }}>
+          THE LEGAL
         </h2>
         <p className="text-muted-foreground text-center mb-16 max-w-xl mx-auto">
           Foxnose Brewing operates fully within the Swedish gårdsförsäljning

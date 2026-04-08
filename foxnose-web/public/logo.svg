@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="99" fill="#0f0f0f"/>
+
+  <!-- Outer ring -->
+  <circle cx="100" cy="100" r="95" fill="none" stroke="#D4921A" stroke-width="2.5"/>
+
+  <!-- Inner ring -->
+  <circle cx="100" cy="100" r="78" fill="none" stroke="#D4921A" stroke-width="1.5"/>
+
+  <!-- Fox nose oval -->
+  <ellipse cx="100" cy="100" rx="21" ry="14" fill="#D4921A"/>
+  <!-- Nostrils -->
+  <ellipse cx="93" cy="101" rx="4.5" ry="3.5" fill="#0f0f0f" opacity="0.65"/>
+  <ellipse cx="107" cy="101" rx="4.5" ry="3.5" fill="#0f0f0f" opacity="0.65"/>
+  <!-- Nose bridge divot -->
+  <line x1="100" y1="88" x2="100" y2="97" stroke="#0f0f0f" stroke-width="1.5" opacity="0.25"/>
+  <!-- Shine highlight -->
+  <ellipse cx="94" cy="94" rx="3.5" ry="2.2" fill="rgba(255,255,255,0.22)" transform="rotate(-25,94,94)"/>
+
+  <!-- Whiskers left -->
+  <line x1="48" y1="90" x2="76" y2="96" stroke="#D4921A" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="48" y1="100" x2="76" y2="100" stroke="#D4921A" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="50" y1="110" x2="76" y2="104" stroke="#D4921A" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Whiskers right -->
+  <line x1="152" y1="90" x2="124" y2="96" stroke="#D4921A" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="152" y1="100" x2="124" y2="100" stroke="#D4921A" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="150" y1="110" x2="124" y2="104" stroke="#D4921A" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Divider lines flanking nose -->
+  <line x1="30" y1="116" x2="80" y2="116" stroke="#D4921A" stroke-width="1" opacity="0.6"/>
+  <line x1="120" y1="116" x2="170" y2="116" stroke="#D4921A" stroke-width="1" opacity="0.6"/>
+  <polygon points="98,113 100,117 102,113 100,110" fill="#D4921A" opacity="0.8"/>
+
+  <!-- Top arc path: FOXNOSE -->
+  <path id="topArc" d="M 14 100 A 86 86 0 0 1 186 100" fill="none"/>
+  <text font-family="Impact, 'Arial Black', Arial, sans-serif" font-size="21" fill="#D4921A" letter-spacing="6">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">FOXNOSE</textPath>
+  </text>
+
+  <!-- Bottom arc path: BREWING COMPANY (path runs right→bottom→left so text reads correctly) -->
+  <path id="bottomArc" d="M 186 100 A 86 86 0 0 0 14 100" fill="none"/>
+  <text font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#D4921A" letter-spacing="2.5">
+    <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">BREWING COMPANY</textPath>
+  </text>
+</svg>

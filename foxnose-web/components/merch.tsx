@@ -2,10 +2,10 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 
 const items = [
-  { name: "Foxnose T-Shirt" },
-  { name: "Pint Glass" },
-  { name: "Cap" },
-  { name: "Tote Bag" },
+  { name: "Foxnose T-Shirt", image: null },
+  { name: "Pint Glass", image: null },
+  { name: "Cap", image: null },
+  { name: "Tote Bag", image: "/FOXtote.png" },
 ]
 
 export function Merch() {
@@ -22,6 +22,10 @@ export function Merch() {
           {items.map((item) => (
             <Card key={item.name} className="flex flex-col items-center text-center py-8 px-4 gap-4">
               <CardContent className="p-0 flex flex-col items-center gap-3">
+                {item.image && (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={item.image} alt={item.name} className="w-full object-contain mb-2" />
+                )}
                 <p className="font-medium text-sm">{item.name}</p>
                 <Badge variant="secondary">Coming Soon</Badge>
               </CardContent>

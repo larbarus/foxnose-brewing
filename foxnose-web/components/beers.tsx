@@ -29,7 +29,7 @@ const beers = [
     style: "Stout",
     notes:
       "Roasted coffee and dark chocolate, smooth and full-bodied. Rich without being heavy.",
-    abv: "~6.1% ABV",
+    abv: "10.1% ABV",
   },
 ]
 

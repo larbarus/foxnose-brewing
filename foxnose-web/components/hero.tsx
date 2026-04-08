@@ -28,7 +28,7 @@ export function Hero() {
           className="mx-auto mb-3 w-full max-w-xl"
           priority
         />
-        <p className="mt-2 mb-5 max-w-xl mx-auto text-center uppercase" style={{ fontFamily: "'Bebas Neue', sans-serif", color: '#83807A', fontSize: '1rem', letterSpacing: '0.05em' }}>
+        <p className="mt-2 mb-5 max-w-xl mx-auto text-center text-sm leading-relaxed" style={{ color: '#83807A' }}>
           Small-batch, farm-brewed craft beer made with love in Cream Island, Sweden. Available and served at Foxnose Brewery under the Small Farm Sale Act 2025:299
         </p>
 

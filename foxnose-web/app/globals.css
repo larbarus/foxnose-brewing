@@ -49,9 +49,9 @@
   --font-mono: "Geist Mono", "Geist Mono Fallback", ui-monospace, monospace;
 }
 
-@keyframes panRightToLeft {
-  from { object-position: 100% bottom; }
-  to   { object-position: 0% bottom; }
+@keyframes foxSlide {
+  from { left: 100%; }
+  to   { left: -300%; }
 }
 
 .font-irish-grover {

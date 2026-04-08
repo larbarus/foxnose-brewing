@@ -22,7 +22,7 @@ export function Hero() {
         <p className="text-sm font-medium tracking-widest uppercase mb-3" style={{ color: '#FFA406' }}>
           Cream Island, Sweden
         </p>
-        <div className="mx-auto mb-3 w-full max-w-xl relative" style={{ aspectRatio: '600 / 300' }}>
+        <div className="mx-auto mb-3 w-full max-w-xl relative overflow-hidden" style={{ aspectRatio: '600 / 300' }}>
           {/* Vit logo som bas */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
@@ -30,23 +30,10 @@ export function Hero() {
             alt="Foxnose Brewing"
             className="absolute inset-0 w-full h-full object-contain"
           />
-          {/* Video maskad mot logo-formen — räven panorerar in från höger och ut till vänster */}
-          <video
-            ref={videoRef}
-            autoPlay
-            muted
-            loop
-            playsInline
-            onLoadedMetadata={() => {
-              if (videoRef.current) {
-                const dur = videoRef.current.duration
-                videoRef.current.style.animationDuration = `${dur}s`
-              }
-            }}
-            className="absolute inset-0 w-full h-full object-cover mix-blend-multiply"
+          {/* Maskad yta — räven glider fysiskt in från höger och ut till vänster */}
+          <div
+            className="absolute inset-0"
             style={{
-              objectPosition: '100% bottom',
-              animation: 'panRightToLeft 8s linear infinite',
               maskImage: 'url(/FOXneg.png)',
               maskSize: 'contain',
               maskRepeat: 'no-repeat',
@@ -58,8 +45,27 @@ export function Hero() {
               WebkitMaskPosition: 'center',
             } as React.CSSProperties}
           >
-            <source src="/FOXvideo.mp4" type="video/mp4" />
-          </video>
+            <video
+              ref={videoRef}
+              autoPlay
+              muted
+              loop
+              playsInline
+              onLoadedMetadata={() => {
+                if (videoRef.current) {
+                  const dur = videoRef.current.duration
+                  videoRef.current.style.animationDuration = `${dur}s`
+                }
+              }}
+              className="absolute top-0 h-full"
+              style={{
+                width: '300%',
+                animation: 'foxSlide 8s linear infinite',
+              }}
+            >
+              <source src="/FOXvideo.mp4" type="video/mp4" />
+            </video>
+          </div>
         </div>
         <p className="mt-0 mb-5 max-w-xl mx-auto text-center text-sm leading-relaxed" style={{ color: '#83807A' }}>
           Small-batch, farm-brewed craft beer made with love in Cream Island, Sweden. Available and served at Foxnose Brewery under the Small Farm Sale Act 2025:299

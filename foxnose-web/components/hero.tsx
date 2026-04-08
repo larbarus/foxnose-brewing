@@ -58,7 +58,7 @@ export function Hero() {
               WebkitMaskPosition: 'center',
             } as React.CSSProperties}
           >
-            <source src="/black-fox-moving-forward.mp4" type="video/mp4" />
+            <source src="/FOXvideo.mp4" type="video/mp4" />
           </video>
         </div>
         <p className="mt-0 mb-5 max-w-xl mx-auto text-center text-sm leading-relaxed" style={{ color: '#83807A' }}>

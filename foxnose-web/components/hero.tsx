@@ -1,9 +1,12 @@
 "use client"
 
+import { useRef } from "react"
 import { buttonVariants } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
 
 export function Hero() {
+  const videoRef = useRef<HTMLVideoElement>(null)
+
   return (
     <section className="relative flex items-center justify-center overflow-hidden py-4">
       {/* Amber glow */}
@@ -27,14 +30,23 @@ export function Hero() {
             alt="Foxnose Brewing"
             className="absolute inset-0 w-full h-full object-contain"
           />
-          {/* Video maskad mot logo-formen — räven rör sig genom bokstäverna */}
+          {/* Video maskad mot logo-formen — räven panorerar in från höger och ut till vänster */}
           <video
+            ref={videoRef}
             autoPlay
             muted
             loop
             playsInline
-            className="absolute inset-0 w-full h-full object-contain object-bottom mix-blend-multiply"
+            onLoadedMetadata={() => {
+              if (videoRef.current) {
+                const dur = videoRef.current.duration
+                videoRef.current.style.animationDuration = `${dur}s`
+              }
+            }}
+            className="absolute inset-0 w-full h-full object-cover mix-blend-multiply"
             style={{
+              objectPosition: '100% bottom',
+              animation: 'panRightToLeft 8s linear infinite',
               maskImage: 'url(/FOXneg.png)',
               maskSize: 'contain',
               maskRepeat: 'no-repeat',

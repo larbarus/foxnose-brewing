@@ -18,6 +18,7 @@ Foxnose Brewing Company is a microbrewery based in Voxnaes, Sweden. Small-scale 
 - **URL:** foxnosebrewing.com
 - **Registrar:** Vercel
 - **Cost:** $11.25/year
+- **URL:** foxnosebrewing.com
 
 ## Goals
 

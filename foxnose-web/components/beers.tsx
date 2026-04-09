@@ -28,7 +28,7 @@ const beers = [
   {
     name: "Black Fox",
     latin: "Vulpes vulpes",
-    style: "Stout",
+    style: "Imperial Stout",
     notes:
       "Roasted coffee and dark chocolate, smooth and full-bodied. Rich without being heavy.",
     abv: "10.1% ABV",

@@ -23,8 +23,10 @@ export function Merch() {
             <Card key={item.name} className="flex flex-col items-center text-center py-8 px-4 gap-4">
               <CardContent className="p-0 flex flex-col items-center gap-3">
                 {item.image && (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img src={item.image} alt={item.name} className="w-full object-contain mb-2" />
+                  <div className="w-full mb-2 overflow-hidden" style={{ aspectRatio: '3 / 2' }}>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={item.image} alt={item.name} className="w-full h-full object-cover object-center" />
+                  </div>
                 )}
                 <p className="font-medium text-sm">{item.name}</p>
                 <Badge variant="secondary">Coming Soon</Badge>

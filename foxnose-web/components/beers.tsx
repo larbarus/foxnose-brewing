@@ -51,7 +51,7 @@ export function Beers() {
               <img
                 src={beer.image}
                 alt={beer.name}
-                className="w-20 shrink-0 object-cover object-center"
+                className="w-20 shrink-0 object-cover object-center self-stretch h-full"
               />
               <div className="flex flex-col flex-1">
                 <CardHeader>

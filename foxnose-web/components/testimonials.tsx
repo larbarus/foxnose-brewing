@@ -7,7 +7,7 @@ const testimonials = [
     quote:
       "Pale Fox is unlike anything I've had from a Swedish micro — complex but incredibly drinkable.",
     name: "Erik S.",
-    location: "Stockholm",
+    location: "Uppsala",
     initials: "ES",
   },
   {
@@ -19,10 +19,10 @@ const testimonials = [
   },
   {
     quote:
-      "Black Fox pairs beautifully with smoked meats. A stout that belongs on any craft list.",
-    name: "Jonas M.",
-    location: "Uppsala",
-    initials: "JM",
+      "Of course, 10% alcohol gives Fox Black extra depth, but all the flavors are so nicely combined - coffee, chocolate crunch. The foam is perfect. Oh, so good!",
+    name: "Mark A.",
+    location: "Stockholm",
+    initials: "MA",
   },
 ]
 

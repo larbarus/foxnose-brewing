@@ -23,7 +23,7 @@ const beers = [
     notes:
       "Hazy, citrus-forward with a light refreshing body. Bright and easy-drinking with subtle spice.",
     abv: "~4.8% ABV",
-    image: "/WHITEfox.png",
+    image: "/ARCTICfox.png",
   },
   {
     name: "Black Fox",

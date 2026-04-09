@@ -16,14 +16,14 @@ export function Hero() {
       />
 
       <div className="relative z-10 text-center px-6 max-w-3xl mx-auto">
-        <p className="text-sm font-medium tracking-widest uppercase mb-3" style={{ color: '#FFA406' }}>
+        <p className="text-sm font-medium tracking-widest uppercase" style={{ color: '#FFA406' }}>
           Cream Island, Sweden
         </p>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/FOXFOXneg.png"
           alt="Foxnose Brewing"
-          className="mx-auto mb-3 w-full max-w-xl"
+          className="mx-auto my-3 w-full max-w-xl"
         />
         <p className="text-sm font-medium tracking-widest uppercase mb-3" style={{ color: '#FFA406' }}>
           Artisanal Brewing

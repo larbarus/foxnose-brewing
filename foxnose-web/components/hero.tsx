@@ -26,7 +26,7 @@ export function Hero() {
           className="mx-auto my-3 w-full max-w-xl"
         />
         <p className="text-sm font-medium tracking-widest uppercase mb-3" style={{ color: '#FFA406' }}>
-          Artisanal Brewing
+          Artisanal Brewed
         </p>
         <p className="mt-0 mb-5 max-w-xl mx-auto text-center text-sm leading-relaxed" style={{ color: '#83807A' }}>
           Small-batch, farm-brewed craft beer made with love in Cream Island, Sweden. Available and served at Foxnose Brewery under the Small Farm Sale Act 2025:299

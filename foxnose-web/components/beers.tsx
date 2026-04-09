@@ -46,15 +46,13 @@ export function Beers() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {beers.map((beer) => (
             <Card key={beer.name} className="flex flex-row overflow-hidden">
-              {/* Vänstermarginal — fox-bild med rundade hörn och luft runt */}
-              <div className="flex items-center justify-center p-3 shrink-0">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={beer.image}
-                  alt={beer.name}
-                  className="w-14 object-contain rounded-xl"
-                />
-              </div>
+              {/* Vänstermarginal — fox-bild i full höjd */}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={beer.image}
+                alt={beer.name}
+                className="w-20 shrink-0 object-cover object-center"
+              />
               <div className="flex flex-col flex-1">
                 <CardHeader>
                   <div className="flex items-start justify-between gap-2">

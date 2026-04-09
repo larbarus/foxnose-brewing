@@ -4,7 +4,7 @@ import { Badge } from "@/components/ui/badge"
 const items = [
   { name: "Foxnose T-Shirt", image: "/FOXtee.png" },
   { name: "Pint Glass", image: "/FOXglass.png" },
-  { name: "Cap", image: null },
+  { name: "Cap", image: "/FOXcap.png" },
   { name: "Tote Bag", image: "/FOXtote.png" },
 ]
 

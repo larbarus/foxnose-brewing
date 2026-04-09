@@ -47,7 +47,7 @@ export function Beers() {
           {beers.map((beer) => (
             <Card key={beer.name} className="flex flex-row overflow-hidden">
               {/* Vänstermarginal — fox-bild kant till kant */}
-              <div className="w-20 shrink-0 self-stretch p-2">
+              <div className="w-28 shrink-0 self-stretch py-2 pl-2">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={beer.image}
@@ -56,7 +56,7 @@ export function Beers() {
                 />
               </div>
               <div className="flex flex-col flex-1">
-                <CardHeader>
+                <CardHeader className="px-2 pt-2 pb-1">
                   <div className="flex items-start justify-between gap-2">
                     <CardTitle className="text-xl font-bold">
                       {beer.name}
@@ -67,7 +67,7 @@ export function Beers() {
                     </Badge>
                   </div>
                 </CardHeader>
-                <CardContent className="flex flex-col gap-4 flex-1">
+                <CardContent className="flex flex-col gap-4 flex-1 px-2 pb-2 pt-0">
                   <p className="text-muted-foreground text-sm leading-relaxed">
                     {beer.notes}
                   </p>

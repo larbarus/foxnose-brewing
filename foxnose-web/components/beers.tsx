@@ -19,9 +19,9 @@ const beers = [
   {
     name: "Arctic Fox",
     latin: "Vulpes lagopus",
-    style: "Wheat Beer",
+    style: "Lager Beer",
     notes:
-      "Hazy, citrus-forward with a light refreshing body. Bright and easy-drinking with subtle spice.",
+      "Crisp, citrus-forward with a light refreshing body. Bright and easy-drinking with subtle spice.",
     abv: "~4.8% ABV",
     image: "/ARCTICfox.png",
   },

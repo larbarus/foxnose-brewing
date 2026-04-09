@@ -47,12 +47,12 @@ export function Beers() {
           {beers.map((beer) => (
             <Card key={beer.name} className="flex flex-row overflow-hidden">
               {/* Vänstermarginal — fox-bild kant till kant */}
-              <div className="w-20 shrink-0 self-stretch ml-2">
+              <div className="w-20 shrink-0 self-stretch p-2">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={beer.image}
                   alt={beer.name}
-                  className="w-full h-full object-cover object-center"
+                  className="w-full h-full object-cover object-center rounded-lg"
                 />
               </div>
               <div className="flex flex-col flex-1">

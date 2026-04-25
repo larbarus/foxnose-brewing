@@ -2,10 +2,10 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 
 const items = [
-  { name: "Foxnose T-Shirt", image: "/FOXtee.png" },
-  { name: "Pint Glass", image: "/FOXglass.png" },
-  { name: "Cap", image: "/FOXcap.png" },
-  { name: "Tote Bag", image: "/FOXtote.png" },
+  { name: "Foxnose T-Shirt", image: "/FOXtee.png", status: "Buy now" },
+  { name: "Pint Glass", image: "/FOXglass.png", status: "Out of stock" },
+  { name: "Cap", image: "/FOXcap.png", status: "Out of stock" },
+  { name: "Tote Bag", image: "/FOXtote.png", status: "Buy now" },
 ]
 
 export function Merch() {
@@ -29,7 +29,7 @@ export function Merch() {
                   </div>
                 )}
                 <p className="font-medium text-sm">{item.name}</p>
-                <Badge variant="secondary">Out of stock</Badge>
+                <Badge variant="secondary">{item.status}</Badge>
               </CardContent>
             </Card>
           ))}

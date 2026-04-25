@@ -50,8 +50,8 @@
 }
 
 @keyframes foxSlide {
-  from { left: 100%; }
-  to   { left: -300%; }
+  from { transform: translateX(110vw); }
+  to   { transform: translateX(-110vw); }
 }
 
 .font-irish-grover {

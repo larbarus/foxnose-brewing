@@ -8,7 +8,7 @@ import { Badge } from "@/components/ui/badge"
 
 const beers = [
   {
-    name: "Pale Fox",
+    name: "Räven Röd",
     latin: "Vulpes pallida",
     style: "Amber Ale",
     notes:
@@ -17,21 +17,21 @@ const beers = [
     image: "/PALEfox.png",
   },
   {
-    name: "Arctic Fox",
+    name: "Voxnaes Vit",
     latin: "Vulpes lagopus",
-    style: "Lager Beer",
+    style: "Wheat Beer",
     notes:
-      "Crisp, citrus-forward with a light refreshing body. Bright and easy-drinking with subtle spice.",
+      "Hazy, citrus-forward with a light refreshing body. Bright and easy-drinking with subtle spice.",
     abv: "~4.8% ABV",
     image: "/ARCTICfox.png",
   },
   {
-    name: "Black Fox",
+    name: "Mörk Dal",
     latin: "Vulpes vulpes",
-    style: "Imperial Stout",
+    style: "Stout",
     notes:
       "Roasted coffee and dark chocolate, smooth and full-bodied. Rich without being heavy.",
-    abv: "10.1% ABV",
+    abv: "~6.1% ABV",
     image: "/BLACKfox.png",
   },
 ]

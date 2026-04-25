@@ -9,8 +9,8 @@ import { cn } from "@/lib/utils"
 const links = [
   { label: "Beer", href: "#beers" },
   { label: "Merch", href: "#merch" },
-  { label: "License", href: "#compliance" },
-  { label: "Rating", href: "#testimonials" },
+  { label: "Tillstånd", href: "#compliance" },
+  { label: "Omdömen", href: "#testimonials" },
 ]
 
 export function Nav() {

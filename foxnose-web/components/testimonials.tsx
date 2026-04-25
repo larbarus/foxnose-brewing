@@ -5,9 +5,9 @@ import { Separator } from "@/components/ui/separator"
 const testimonials = [
   {
     quote:
-      "Pale Fox is unlike anything I've had from a Swedish micro — complex but incredibly drinkable.",
+      "Räven Röd is unlike anything I've had from a Swedish micro — complex but incredibly drinkable.",
     name: "Erik S.",
-    location: "Uppsala",
+    location: "Stockholm",
     initials: "ES",
   },
   {
@@ -19,10 +19,10 @@ const testimonials = [
   },
   {
     quote:
-      "Of course, 10% alcohol gives Fox Black extra depth, but all the flavors are so nicely combined - coffee, chocolate crunch. The foam is perfect. Oh, so good!",
-    name: "Mark A.",
-    location: "Stockholm",
-    initials: "MA",
+      "Mörk Dal pairs beautifully with smoked meats. A stout with real character — not just darkness for show.",
+    name: "Jonas M.",
+    location: "Uppsala",
+    initials: "JM",
   },
 ]
 
@@ -31,7 +31,7 @@ export function Testimonials() {
     <section id="testimonials" className="py-24 px-6">
       <div className="max-w-6xl mx-auto">
         <h2 className="uppercase mb-16 text-center" style={{ fontFamily: "'Bebas Neue', sans-serif", color: '#FFA406', fontSize: 'clamp(4.5rem, 9vw, 6rem)' }}>
-          The Word
+          What People Say
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {testimonials.map((t) => (

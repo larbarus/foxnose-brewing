@@ -29,7 +29,7 @@ export function Merch() {
                   </div>
                 )}
                 <p className="font-medium text-sm">{item.name}</p>
-                <Badge variant="secondary">Coming Soon</Badge>
+                <Badge variant="secondary">Out of stock</Badge>
               </CardContent>
             </Card>
           ))}

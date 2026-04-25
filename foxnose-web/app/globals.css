@@ -49,11 +49,6 @@
   --font-mono: "Geist Mono", "Geist Mono Fallback", ui-monospace, monospace;
 }
 
-@keyframes foxSlide {
-  from { transform: translateX(110vw); }
-  to   { transform: translateX(-110vw); }
-}
-
 .font-irish-grover {
   font-family: 'Irish Grover', cursive !important;
 }

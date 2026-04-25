@@ -19,12 +19,14 @@ export function Hero() {
         <p className="text-sm font-medium tracking-widest uppercase" style={{ color: '#FFA406' }}>
           Cream Island, Sweden
         </p>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/FOXFOXneg.png"
-          alt="Foxnose Brewing"
-          className="mx-auto my-3 w-full max-w-xl"
-        />
+        <div className="relative mx-auto my-3 w-full max-w-xl">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/FOXFOXneg.png"
+            alt="Foxnose Brewing"
+            className="w-full"
+          />
+        </div>
         <p className="text-sm font-medium tracking-widest uppercase mb-3" style={{ color: '#FFA406' }}>
           Truly Artisanal
         </p>

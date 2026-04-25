@@ -22,7 +22,7 @@ export function Hero() {
         <div className="relative mx-auto my-3 w-full max-w-xl">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/FOXFOXneg.png"
+            src="/FOXFOXanimated.webp"
             alt="Foxnose Brewing"
             className="w-full"
           />
